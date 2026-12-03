@@ -32,4 +32,4 @@ Spanish (native), English (C1), German (B1–B2) and Italian (B1–B2).
 
 ## Career interests
 
-I am interested in permanent academic or research positions that combine independent research, teaching, student supervision, scientific software and interdisciplinary collaboration. My preferred start date for a next position is summer 2027. Geographically, I am particularly interested in Germany, the Netherlands, Belgium, Switzerland and Austria, while remaining open to other locations.
+I am interested in permanent academic or research positions that combine independent research, teaching, student supervision, scientific software and interdisciplinary collaboration. Geographically, I am particularly interested in Germany, the Netherlands, Belgium, Switzerland and Austria, while remaining open to other locations.
