@@ -14,7 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 lang: en-US
-title: Mauricio Sevilla | Theoretical and Computational Physicist
+title: Mauricio Sevilla
 email: mailto:jmasevillam@gmail.com
 description: Theoretical and computational physics, statistical mechanics, molecular simulation and computational materials science.
 baseurl: # the optional subpath of your site, e.g. "/blog"
