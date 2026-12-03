@@ -14,11 +14,11 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 lang: en-US
-title: Personal Website
+title: Mauricio Sevilla | Theoretical and Computational Physicist
 email: mailto:jmasevillam@gmail.com
-description:
+description: Theoretical and computational physics, statistical mechanics, molecular simulation and computational materials science.
 baseurl: # the optional subpath of your site, e.g. "/blog"
-url: # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url: https://jmsevillam.github.io
 author:
   name: Mauricio Sevilla
   twitter:
