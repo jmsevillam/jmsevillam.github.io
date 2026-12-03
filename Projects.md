@@ -1,5 +1,5 @@
 ---
-title: "Projects"
+title: "Methods & Software"
 layout: about
 ---
 

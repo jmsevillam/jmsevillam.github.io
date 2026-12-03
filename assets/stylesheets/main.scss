@@ -27,9 +27,19 @@ body {
 #masthead {
   border-bottom: 1px solid #dce4e8;
   background: rgba(255, 255, 255, 0.92);
+  position: relative;
+  z-index: 20;
 
   .inner {
+    align-items: center;
+    display: flex;
+    gap: 1rem 2rem;
+    justify-content: space-between;
     max-width: 74rem;
+    min-height: 4.5rem;
+    padding: 0.6rem 1rem;
+
+    @include breakpoint($medium) { padding-right: 2rem; padding-left: 2rem; }
   }
 
   .site-title {
@@ -38,6 +48,34 @@ body {
     letter-spacing: 0.01em;
 
     a { color: $academic-ink; }
+  }
+
+  .site-nav {
+    flex: 1;
+
+    .menu {
+      align-items: center;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.25rem;
+      justify-content: flex-end;
+      margin: 0;
+    }
+
+    a {
+      border-bottom: 2px solid transparent;
+      color: $academic-muted;
+      display: inline-block;
+      font-size: 0.9rem;
+      padding: 0.45rem 0 0.3rem;
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible { border-bottom-color: $academic-accent; color: $academic-ink; }
+
+    a[aria-current="page"] { border-bottom-color: $academic-accent; color: $academic-ink; font-weight: 600; }
+    .menu-contact a { color: $academic-accent; font-weight: 600; }
   }
 }
 
@@ -205,19 +243,24 @@ body {
   .text-link { color: $academic-accent; font-weight: 600; text-decoration: none; }
 }
 
-.sidebar {
-  background: #172a3a;
+.site-nav a { transition: color 150ms ease, border-color 150ms ease; }
 
-  a { color: #e8f0f3; }
-  a:hover { color: #8ed3c9; }
-
-  .site-nav .menu-item a { border-bottom-color: rgba(255, 255, 255, 0.12); }
+.site-footer {
+  border-top: 1px solid #dce4e8;
+  background: #fff;
+  color: $academic-muted;
 }
 
-.site-nav .menu-item a,
-.contact-list a { transition: color 150ms ease; }
+:focus-visible {
+  outline: 3px solid rgba(20, 125, 120, 0.45);
+  outline-offset: 3px;
+}
 
 @media (max-width: 767px) {
+  #masthead .inner { align-items: flex-start; flex-direction: column; gap: 0.2rem; padding-top: 0.7rem; padding-bottom: 0.7rem; }
+  #masthead .site-nav { width: 100%; }
+  #masthead .site-nav .menu { justify-content: flex-start; gap: 0.1rem 1rem; }
+  #masthead .site-nav a { font-size: 0.84rem; }
   .intro > .inner { padding-top: 3rem; padding-bottom: 2.75rem; }
   .page-content { padding-top: 2rem; }
   .home-cta { margin-left: 1rem; margin-right: 1rem; }

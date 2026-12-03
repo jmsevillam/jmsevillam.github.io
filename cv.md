@@ -1,11 +1,11 @@
 ---
-title: Academic profile
+title: Profile
 layout: about
 ---
 
 ## Current position
 
-**Postdoctoral researcher**, Organic Electronics group, Max Planck Institute for Polymer Research, Mainz, Germany. I develop computational methods and software workflows for molecular simulation of deposited organic thin films. My postdoctoral work overlapped with the final period of my doctorate.
+**Postdoctoral researcher**, Organic Electronics group, Max Planck Institute for Polymer Research, Mainz, Germany. I develop computational methods and software workflows for molecular simulation of deposited organic thin films. My postdoctoral work overlapped with the final period of my doctorate. [Institutional group profile](https://pages-andrienko-10bcaa2045685d6c9509367c68ef5f030a701b968e1f8e8.pages.mpip-mainz.mpg.de/people/moreno/).
 
 ## Education
 

@@ -13,11 +13,13 @@ My work includes simulation preparation and automation, reusable tools for simul
 
 ## Statistical mechanics and molecular thermodynamics
 
-My doctoral research examined how molecular correlations and fluctuations relate to macroscopic thermodynamic properties. Topics included Kirkwood–Buff theory, finite-size effects, particle-number fluctuations, grand-canonical and thermodynamic limits, chemical potentials, solvation, molecular mixtures, excess entropy and transport. I also worked with open-system molecular simulation approaches, including Hamiltonian adaptive resolution simulation.
+My doctoral research examined how molecular correlations and fluctuations relate to macroscopic thermodynamic properties. We developed finite-size integral equations to identify and correct simulation-size effects, then applied them to model and molecular systems to calculate thermodynamic properties in the thermodynamic limit. This work included Kirkwood–Buff theory, particle-number fluctuations, chemical potentials, solvation, molecular mixtures, excess entropy and transport.
+
+I also studied how to test whether a simulation samples the grand-canonical ensemble. In this context, our work established the consistency of Hamiltonian Adaptive Resolution Simulation (H-AdResS) as an approach for open-boundary molecular dynamics, where atomistic and ideal-gas regions coexist in thermal and chemical equilibrium.
 
 ## Semiclassical and quantum dynamics
 
-During my master's research at the Universidad Nacional de Colombia, I studied semiclassical quantum dynamics and the propagation of quantum information using classical trajectories. I investigated the Dittrich–Van Vleck semiclassical representation and developed an efficient, highly parallelisable initial-value formulation and its computational implementation.
+During my bachelor's and master's studies at the Universidad Nacional de Colombia, I worked in the Chaos and Complexity group on semiclassical dynamics in the Wigner representation. Under the supervision of Carlos Viviescas, I investigated a van Vleck–Gutzwiller-like phase-space propagator and its ability to describe quantum correlations over long times. The work led to an efficient, highly parallelisable initial-value representation, connecting classical trajectory information with quantum dynamics.
 
 ## Future directions
 
@@ -25,9 +27,4 @@ I am interested in predictive modelling of molecular materials, statistical mech
 
 ## Selected publications
 
-- M. Sevilla and R. Cortes-Huerto, “Connecting density fluctuations and Kirkwood–Buff integrals for finite-size systems,” *The Journal of Chemical Physics* **156**, 044202 (2022).
-- M. Sevilla, A. Banerjee and R. Cortes-Huerto, “Finite-size excess-entropy scaling for simple liquids,” *The Journal of Chemical Physics* **158**, 204501 (2023).
-- M. Sevilla, L. A. Baptista, K. Kremer and R. Cortes-Huerto, “Density fluctuations, solvation thermodynamics, and coexistence curves in grand canonical molecular dynamics simulations,” *The Journal of Chemical Physics* **162**, 084503 (2025).
-- J. M. Sevilla Moreno, “From finite-size thermodynamics to grand canonical molecular dynamics” (2026).
-
-[See the complete and up-to-date publication list on Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=de&user=uuCO6oYAAAAJ).
+Selected work is collected on the [Publications page](/Publications.html). For the complete and current record, visit [Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=de&user=uuCO6oYAAAAJ).
